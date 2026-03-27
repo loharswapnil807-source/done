@@ -1,0 +1,155 @@
+<html>
+    <head>
+    <title>Place Your Order</title>
+    </head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #6fbdb0 0%, #c4b84e 100%); /* Simulates the gradient background */
+        }
+
+        .container {
+            background-color: #d6d0ab;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            width: 500px; 
+        }
+
+        h1 {
+            text-align: center;
+            color:oklab(62.019999999999996% 0.12528 0.09591);
+            margin-bottom: 30px;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            font-size: 14px;
+            color: #7cb421;
+            margin-bottom: 5px;
+        }
+
+        .input-group input,
+        .input-group textarea,
+        .input-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #23bd635b;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 16px;
+            transition: border-color 0.3s; 
+        }
+
+        
+        .input-group input:hover,
+        .input-group textarea:hover,
+        .input-group select:hover {
+            border-color: #751c1c; 
+        }
+
+        .radio-group,
+        .checkbox-group {
+            margin-bottom: 20px;
+        }
+
+        .radio-group label,
+        .checkbox-group label {
+            margin-right: 15px;
+            font-size: 16px;
+        }
+
+        .button-group {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.2s; 
+        }
+
+        .btn-reset {
+            background-color: #dfd4a46c;
+            color: #665d5d;
+            border: 1px solid #8b2e2e;
+        }
+
+        .btn-register {
+            background-color: #225b99fd;
+            color: #f0e8e8;
+        }
+
+        
+        .btn:hover {
+            transform: scale(1.03); 
+        }
+
+        .btn-reset:hover {
+            background-color: #f11212; 
+        }
+
+        .btn-register:hover {
+            background-color: #12d68b; 
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="container">
+        <form onsubmit=showmessage()>
+        <h1>Place Your Order</h1>
+        <form action="">
+            <div class="input-group">
+                <label for="fullName">Enter your full name</label>
+                <input type="text" id="fullName" placeholder="John Snow" required>
+                
+            </div>
+            <div class="input-group">
+                <label for="mobileNumber">Enter your mobile number</label>
+                <input type="tel" id="mobileNumber" placeholder="91+" required>
+            </div>
+            <div class="input-group">
+                <label for="email">Enter your email</label>
+                <input type="email" id="email" placeholder="johnsnow@gmail.com" required>
+            </div>
+            
+            
+            
+           
+            
+            <div class="input-group">
+                <label for="address">Address</label>
+                <textarea id="address" rows="4" required></textarea>
+            </div>
+            <div class="button-group">
+                <button type="reset" class="btn btn-reset">Cancle</button>
+                <button type="submit" class="btn btn-register">Place Order</button>
+            </form>        
+            <script>
+            function showmessage()
+            {
+                alert('Registration Completed');
+            }
+            </script>
+            </div>
+        
+    </div>
+</body>
+</html>
+</body>
